@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ميزان السيرة — CV Insight AR</title>
+<style>
+:root{--bg:#f3f6f5;--paper:#fff;--ink:#172f2b;--muted:#536763;--line:#dce6e2;--brand:#126b56;--green:#087855;--green-bg:#e7f5ed;--amber:#915400;--amber-bg:#fff3de;--blue:#285c9d;--blue-bg:#eef5ff;--shadow:0 12px 32px #173f3210}*{box-sizing:border-box}body{margin:0;font:16px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}button,textarea,input{font:inherit}button{cursor:pointer}a{color:var(--brand)}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{background:#152f2a;color:white;padding:17px 0}.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}.mark{width:38px;height:38px;border:1px solid #6fcbad;border-radius:12px;display:grid;place-items:center;color:#a0e9d0}.version{font-size:12px;color:#b5d4c9;letter-spacing:1px}.hero{padding:36px 0 23px}.eyebrow{font-weight:700;color:var(--brand);font-size:13px}.hero h1{line-height:1.25;font-size:clamp(30px,4.5vw,49px);margin:7px 0 9px}.hero p{max-width:760px;color:var(--muted);margin:0}.privacy{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{background:#e3f1e9;color:#185b46;border-radius:30px;padding:4px 11px;font-size:13px}.panel{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px}.input-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel h2{margin:0 0 2px;font-size:21px}.hint{margin:0 0 13px;color:var(--muted);font-size:14px}textarea{display:block;width:100%;border:1px solid #b8cac3;border-radius:10px;padding:12px;color:var(--ink);background:#fbfdfc;resize:vertical;min-height:214px;line-height:1.6;unicode-bidi:plaintext}textarea:focus{outline:3px solid #8ad0bb;outline-offset:1px}.manual textarea{min-height:77px;margin-top:7px}.manual{margin-top:15px}.manual label,.fieldlabel{font-weight:700;display:block;margin-bottom:5px}.actions{display:flex;gap:10px;align-items:center;margin:16px 0;flex-wrap:wrap}.btn{border:1px solid var(--line);color:var(--ink);background:#fff;padding:10px 18px;border-radius:10px;font-weight:700}.btn:hover{background:#e8f4ef}.primary{background:var(--brand);color:white;border-color:var(--brand)}.primary:hover{background:#095741}.status{font-size:13px;color:var(--muted);margin-inline-start:auto}.error{color:#9b2b24;background:#fff0ef;padding:12px;border-radius:10px}.results{margin:24px 0 35px}.results h2{margin:0;font-size:26px}.result-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.metric b{display:block;font-size:30px;line-height:1.2;margin:7px 0;color:var(--brand)}.metric small{display:block;color:var(--muted);font-size:12px}.meter{height:8px;border-radius:20px;background:#e5ece9;margin:12px 0 0;overflow:hidden}.bar{height:100%;background:#248466;border-radius:20px;transition:width .2s}.result-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;margin-top:13px}.row{display:flex;align-items:flex-start;gap:10px;border-bottom:1px solid var(--line);padding:12px 0}.row:last-child{border:0;padding-bottom:0}.badge{white-space:nowrap;padding:3px 8px;border-radius:7px;font-size:12px;font-weight:700}.pass{background:var(--green-bg);color:var(--green)}.review{background:var(--amber-bg);color:var(--amber)}.row p{font-size:13px;color:var(--muted);margin:2px 0 0}.row strong{font-size:15px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.chip{font-size:13px;border:1px solid transparent;border-radius:8px;padding:3px 11px;unicode-bidi:plaintext;overflow-wrap:anywhere}.missing{background:var(--amber-bg);color:var(--amber)}.matched{background:var(--green-bg);color:var(--green)}.subhead{font-weight:700;margin-top:15px}.note{margin-top:12px;padding:12px;color:#234b69;background:var(--blue-bg);border-radius:10px;font-size:13px}.flags{margin-top:12px}.flags ul{margin:8px 0 0;padding-inline-start:22px}.flags li{margin-bottom:7px}.footer{border-top:1px solid var(--line);padding:20px 0;margin-top:30px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:730px){.input-grid,.result-grid{grid-template-columns:1fr}.summary{grid-template-columns:1fr 1fr}.metric:first-child{grid-column:1/-1}.panel{padding:15px}.hero{padding:24px 0 17px}textarea{min-height:175px}.status{margin-inline-start:0;width:100%}.btn{flex:1}.wrap{width:calc(100% - 24px)}}@media print{body{background:white}.top,.hero,.input-grid,.actions,.footer,.result-head button{display:none!important}.results{margin:0}.panel,.metric{box-shadow:none}.result-grid{grid-template-columns:1fr}.wrap{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true">✓</div> ميزان السيرة <span class="version" dir="ltr">v0.1</span></div><span class="version" dir="ltr">CV INSIGHT AR</span></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">فحص نصي استرشادي · عربي / English</div><h1>سيرتك المهنية، بمنظور أوضح.</h1><p>راجع بنية سيرتك وقارن الكلمات المطلوبة في إعلان الوظيفة مع النص الذي كتبته. النتائج تساعدك على المراجعة، ولا تدّعي أنها درجة من نظام توظيف حقيقي.</p><div class="privacy"><span class="pill">🔒 يعمل محليًا دون خادم</span><span class="pill">لا حساب ولا رفع بيانات</span><span class="pill">مجانًا · دون API</span></div></section>
+<section class="input-grid" aria-label="مدخلات التحليل">
+<div class="panel"><h2>١. نص السيرة الذاتية</h2><p class="hint">انسخ النص من ملف Word أو PDF. لا حاجة للبيانات الحساسة.</p><label class="fieldlabel" for="cv">السيرة الذاتية</label><textarea id="cv" dir="auto" maxlength="80000" placeholder="الملخص المهني، الخبرات، التعليم، المهارات…"></textarea></div>
+<div class="panel"><h2>٢. متطلبات الوظيفة</h2><p class="hint">اختياري. ألصق الإعلان أو حدّد بنفسك كلمات يبحث عنها مسؤول التوظيف.</p><label class="fieldlabel" for="job">الوصف الوظيفي</label><textarea id="job" dir="auto" maxlength="30000" placeholder="مثال: خبرة في خدمة العملاء ومبيعات التجزئة وإعداد التقارير…"></textarea><div class="manual"><label for="manual">كلمات محددة (اختياري)</label><textarea id="manual" dir="auto" maxlength="5000" placeholder="Excel، خدمة العملاء، CRM"></textarea><p class="hint">تفصل بينها بالفاصلة. الكلمات اليدوية تتقدم على القائمة المقترحة.</p></div></div>
+</section>
+<div class="actions"><button id="analyze" class="btn primary">فحص السيرة</button><button id="demo" class="btn">جرّب مثالًا افتراضيًا</button><button id="clear" class="btn">مسح البيانات</button><span id="counter" class="status" aria-live="polite">جاهز للفحص</span></div>
+<div id="error" class="error" role="alert" hidden></div>
+<section id="results" class="results" aria-live="polite" hidden>
+<div class="result-head"><h2>نتيجة الفحص</h2><button id="print" class="btn">طباعة / حفظ PDF</button></div>
+<div class="summary"><div class="metric"><span>تغطية الكلمات المختارة</span><b id="score">—</b><small id="scoreLabel">ليست درجة ATS</small><div class="meter" role="img" aria-label="نسبة ظهور الكلمات"><div class="bar" id="bar" style="width:0%"></div></div></div><div class="metric"><span>عناوين الأقسام الظاهرة</span><b id="sectionCount"></b><small>اختيارية حسب نوع الوظيفة</small></div><div class="metric"><span>مؤشرات تحتاج مراجعة</span><b id="reviewCount"></b><small>ليست أخطاء مؤكدة</small></div></div>
+<div class="result-grid"><div class="panel"><h2>فحص البنية</h2><p class="hint" id="stats"></p><div id="checks"></div><div id="sections" class="chips"></div></div><div class="panel"><h2>مطابقة الكلمات</h2><p class="hint" id="mode"></p><div class="subhead">ظهرت في السيرة</div><div id="matches" class="chips"></div><div class="subhead">لم تظهر بالنص</div><div id="gaps" class="chips"></div><div class="note">وجود الكلمة لا يثبت المهارة، وغيابها لا يعني عدم امتلاكها. لا تضف شيئًا غير صحيح لمجرد رفع النسبة.</div></div></div>
+<div class="panel flags"><h2>نقاط للمراجعة البشرية</h2><ul id="flags"></ul><div class="note" id="limitations"></div></div>
+</section>
+</main><footer class="footer"><div class="wrap">ميزان السيرة · نسخة تجريبية 0.1.0 · أداة قواعد قابلة للتفسير وليست ضمانًا للقبول الوظيفي. لا تفحص التصميم الأصلي للملفات أو صحة الشهادات.</div></footer>
+<script>
+/* CV Insight AR — deterministic, local-only assessment. */
+(function(root,factory){
+  const api=factory();
+  if(typeof module==='object'&&module.exports)module.exports=api;
+  else root.CVInsight=api;
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+  const SECTION_DEFS=[
+    {id:'summary',label:'نبذة مهنية',aliases:['نبذة مهنية','الملخص المهني','نبذة عني','ملخص','الهدف الوظيفي','professional summary','profile','summary','career objective','objective']},
+    {id:'experience',label:'الخبرات العملية',aliases:['الخبرات العملية','الخبرة العملية','الخبرات المهنية','الخبرة المهنية','الخبرات','خبرة','experience','work experience','professional experience','employment history']},
+    {id:'education',label:'التعليم والمؤهلات',aliases:['التعليم','المؤهلات','المؤهلات العلمية','المؤهل العلمي','education','academic background','qualifications']},
+    {id:'skills',label:'المهارات',aliases:['المهارات','المهارات التقنية','المهارات الشخصية','skills','technical skills','core competencies','competencies']},
+    {id:'training',label:'التدريب والشهادات',aliases:['الدورات','الدورات التدريبية','الشهادات','الشهادات الاحترافية','التدريب','certifications','certificates','training','courses']},
+    {id:'projects',label:'المشاريع',aliases:['المشاريع','المشروعات','مشاريع','projects','portfolio']},
+    {id:'languages',label:'اللغات',aliases:['اللغات','languages']}
+  ];
+  const KEYWORDS=[
+    ['خدمة العملاء','customer service','customer support','خدمه العملاء','دعم العملاء'],
+    ['تجربة العملاء','customer experience','تجربه العملاء'],
+    ['مبيعات التجزئة','retail sales','retail selling','مبيعات التجزئه'],
+    ['المبيعات','sales','selling','مبيعات'],
+    ['حل الشكاوى','complaint resolution','complaint handling','معالجة الشكاوى','حل المشكلات'],
+    ['إدارة علاقات العملاء','crm','customer relationship management'],
+    ['إدارة المخزون','inventory management','stock management','المخزون'],
+    ['نقاط البيع','pos','point of sale','نقطه البيع'],
+    ['البيع الإضافي','upselling','up-selling','بيع اضافي'],
+    ['البيع المتقاطع','cross-selling','cross selling','بيع متقاطع'],
+    ['التفاوض','negotiation','negotiating'],
+    ['التواصل','communication','communication skills','مهارات التواصل'],
+    ['إدارة الفرق','team management','team coordination','تنسيق الفريق','تنسيق الفرق'],
+    ['مؤشرات الأداء','kpi','kpis','performance indicators','key performance indicators'],
+    ['خدمات المرضى','patient services','patient service'],
+    ['تجربة المريض','patient experience','تجربة المرضى'],
+    ['سلامة المرضى','patient safety'],
+    ['الاستقبال','front desk','reception','receptionist'],
+    ['العمليات','operations','branch operations','عمليات الفروع'],
+    ['التنسيق الإداري','administrative support','administrative assistant','اداري'],
+    ['إدخال البيانات','data entry','ادخال بيانات'],
+    ['تحليل البيانات','data analysis','data analytics','تحليل بيانات'],
+    ['Microsoft Excel','excel','مايكروسوفت اكسل','اكسل'],
+    ['Power BI','power bi','powerbi','باور بي اي','بور بي اي'],
+    ['Power Query','power query','باور كويري'],
+    ['SQL','sql','structured query language'],
+    ['Python','python','بايثون'],
+    ['لوحات المعلومات','dashboard','dashboards','لوحات مؤشرات','داشبورد'],
+    ['إعداد التقارير','reporting','reports','إعداد تقارير'],
+    ['تنظيف البيانات','data cleaning','data cleansing'],
+    ['الذكاء الاصطناعي','artificial intelligence','ai','ذكاء اصطناعي'],
+    ['الأتمتة','automation','أتمتة'],
+    ['اللغة الإنجليزية','english','الانجليزية','الإنجليزيه'],
+    ['اللغة العربية','arabic','العربية'],
+    ['التحصيل','debt collection','collections','تحصيل الديون'],
+    ['اعرف عميلك','kyc','know your customer'],
+    ['الامتثال','compliance','إلتزام','الالتزام التنظيمي'],
+    ['المبيعات المصرفية','banking sales','bank sales'],
+    ['التمويل','financing','finance','تمويل']
+  ];
+  function normalize(value){
+    return String(value??'').normalize('NFKC').toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u0640]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/[٠-٩]/g,x=>String(x.charCodeAt(0)-0x660))
+      .replace(/[۰-۹]/g,x=>String(x.charCodeAt(0)-0x6F0))
+      .replace(/[^\p{L}\p{N}#+]+/gu,' ').trim().replace(/\s+/g,' ');
+  }
+  function hasPhrase(text,phrase){
+    const t=normalize(text), p=normalize(phrase);
+    if(!p)return false;
+    const hay=t.split(' '), needle=p.split(' ');
+    return hay.some((word,i)=>{
+      const first=word===needle[0]||/^[وف]/u.test(word)&&word.slice(1)===needle[0];
+      return first&&needle.slice(1).every((part,j)=>hay[i+j+1]===part);
+    });
+  }
+  function sectionHits(cv){
+    const lines=String(cv??'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+    return SECTION_DEFS.map(s=>{
+      const aliases=s.aliases.map(normalize);
+      const detected=lines.find(line=>{
+        const heading=line.replace(/^\s*(?:[•*#\-–—]|\d+[.)])+\s*/u,'').split(/[:：]/)[0].trim();
+        return aliases.includes(normalize(heading));
+      });
+      return {id:s.id,label:s.label,found:!!detected};
+    });
+  }
+  function termGroups(manual,job){
+    const terms=String(manual??'').split(/[,،;؛\n]+/).map(x=>x.trim()).filter(Boolean).slice(0,40);
+    const grouped=[];
+    const seen=new Set();
+    for(const t of terms){
+      const key=normalize(t);
+      if(!key||seen.has(key))continue;
+      seen.add(key);
+      const group=KEYWORDS.find(g=>g.some(a=>normalize(a)===key));
+      if(group&&grouped.some(x=>x.key===normalize(group[0])))continue;
+      grouped.push({key:group?normalize(group[0]):key,label:t,aliases:group?[...new Set([t,...group])]:[t],source:'manual'});
+    }
+    if(terms.length)return grouped;
+    for(const group of KEYWORDS){
+      if(group.some(t=>hasPhrase(job,t)))grouped.push({key:normalize(group[0]),label:group[0],aliases:group,source:'suggested'});
+    }
+    return grouped;
+  }
+  function analyze({cv='',job='',manual=''}={}){
+    cv=String(cv).slice(0,80000);job=String(job).slice(0,30000);manual=String(manual).slice(0,5000);
+    const trimmed=cv.trim();
+    if(!trimmed)return {error:'ألصق نص السيرة أولًا.'};
+    const sections=sectionHits(cv);
+    const email=/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/.test(cv);
+    const contactText=cv.replace(/[٠-٩]/g,x=>String(x.charCodeAt(0)-0x660)).replace(/[۰-۹]/g,x=>String(x.charCodeAt(0)-0x6F0));
+    const phoneCandidates=contactText.match(/(?:\+?\d[\d\s().-]{7,}\d)/g)||[];
+    const phone=phoneCandidates.some(x=>{const n=x.replace(/\D/g,'');return n.length>=9&&n.length<=15&&!/^20\d{2}20\d{2}/.test(n);});
+    const lines=trimmed.split(/\r?\n/).filter(x=>x.trim()).length;
+    const words=trimmed.split(/\s+/).length;
+    const termList=termGroups(manual,job).map(k=>({label:k.label,source:k.source,matched:k.aliases.some(a=>hasPhrase(cv,a))}));
+    const matched=termList.filter(x=>x.matched);
+    const gaps=termList.filter(x=>!x.matched);
+    const checks=[
+      {label:'بريد إلكتروني',state:email?'pass':'review',detail:email?'اكتشفنا صيغة بريد إلكتروني.':'تحقق من وجود بريد مهني واضح.'},
+      {label:'رقم هاتف',state:phone?'pass':'review',detail:phone?'اكتشفنا رقمًا محتملًا للهاتف.':'لم نكتشف رقم هاتف واضحًا. تحقق يدويًا.'},
+      ...sections.filter(x=>['experience','education','skills'].includes(x.id)).map(s=>({label:s.label,state:s.found?'pass':'review',detail:s.found?'عنوان قسم واضح.':'لم يظهر عنوان مستقل معروف؛ قد يكون القسم موجودًا باسم آخر.'})),
+      {label:'قابلية القراءة النصية',state:words<50?'review':'pass',detail:words<50?'النص قصير جدًا؛ تأكد من اكتمال النسخ.':'النص قابل للتحليل مبدئيًا، لكن هذا لا يفحص تنسيق PDF أو Word.'}
+    ];
+    const flags=[];
+    if(/(?:^|\n)\s*apply\s+for\b/i.test(cv))flags.push('احذف عنوان Apply for إذا كان موجودًا كسطر منفصل؛ اختر عنوانًا مهنيًا طبيعيًا.');
+    if(/(?:^|\n)\s*[-—–_=]{4,}\s*(?:\n|$)/.test(cv))flags.push('راجع الفواصل الأفقية الطويلة وتأكد أنها لا تعيق قراءة النص.');
+    if(/\b(?:expert|guru|ninja|rockstar)\b/i.test(cv)||/(?:خبير|خبيرة|محترف جدا)/.test(cv))flags.push('راجع المسميات القوية (مثل خبير): استخدمها فقط إذا كانت خبرتك تدعمها.');
+    if(!/[0-9٠-٩۰-۹]/.test(cv))flags.push('لا توجد أرقام ظاهرة. أضف إنجازات قابلة للتحقق إذا كانت متوفرة؛ لا تختلق أرقامًا.');
+    if(/(?:\b(?:national id|passport number)\b|رقم الهويه|السجل المدني)/i.test(normalize(cv)))flags.push('تحقق من عدم تضمين رقم هوية أو جواز سفر في السيرة العامة.');
+    if(gaps.length)flags.push('الكلمات غير الظاهرة ليست دليلًا على نقص المهارة. أضفها فقط إن كانت صحيحة ومدعومة بخبرتك.');
+    const percent=termList.length?Math.round(matched.length/termList.length*100):null;
+    return {sections,checks,flags,keywords:termList,matched:matched.length,total:termList.length,percent,words,lines,mode:String(manual).trim()?'manual':'suggested',limitations:'مطابقة نصية استرشادية فقط، لا تحاكي ATS معينًا ولا تتحقق من صحة الخبرة أو مؤهلات صاحب السيرة.'};
+  }
+  return {normalize,hasPhrase,sectionHits,termGroups,analyze};
+});
+
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const el=(type,text,cls)=>{const item=document.createElement(type);if(text!==undefined)item.textContent=text;if(cls)item.className=cls;return item;};
+function empty(node){node.replaceChildren();}
+function chip(container,text,cls){container.appendChild(el('span',text,'chip '+cls));}
+function count(){const text=$('cv').value.trim();$('counter').textContent=text?text.split(/\s+/).length+' كلمة تقريبًا':'جاهز للفحص';}
+function render(result){
+  if(result.error){$('error').textContent=result.error;$('error').hidden=false;$('results').hidden=true;return;}
+  $('error').hidden=true;$('results').hidden=false;
+  $('score').textContent=result.percent===null?'—':result.percent+'%';
+  $('scoreLabel').textContent=result.total?result.matched+' من '+result.total+' كلمات مختارة — ليست درجة ATS':'لم تُحدد كلمات للمقارنة';
+  $('bar').style.width=(result.percent??0)+'%';
+  $('sectionCount').textContent=result.sections.filter(x=>x.found).length+' / '+result.sections.length;
+  $('reviewCount').textContent=result.checks.filter(x=>x.state==='review').length+result.flags.length;
+  $('stats').textContent=result.words+' كلمة تقريبًا · '+result.lines+' أسطر غير فارغة';
+  $('mode').textContent=result.mode==='manual'?'المطابقة مبنية على الكلمات التي أدخلتها.':'المطابقة من قاموس كلمات محدودة موجودة في الإعلان؛ يمكنك إدخال كلماتك الخاصة.';
+  for(const id of ['checks','sections','matches','gaps','flags'])empty($(id));
+  result.checks.forEach(c=>{const row=el('div',undefined,'row'),body=el('div');row.appendChild(el('span',c.state==='pass'?'ظاهر':'راجع','badge '+c.state));body.append(el('strong',c.label),el('p',c.detail));row.append(body);$('checks').append(row);});
+  result.sections.forEach(s=>chip($('sections'),s.label+(s.found?' ✓':' · لم يُكتشف'),s.found?'matched':'missing'));
+  result.keywords.forEach(k=>chip($(k.matched?'matches':'gaps'),k.label,k.matched?'matched':'missing'));
+  if(!result.matched)chip($('matches'),result.total?'لم تظهر كلمات مطابقة':'لا توجد كلمات للفحص','');
+  if(result.matched===result.total)chip($('gaps'),result.total?'لا توجد كلمات غائبة ضمن القائمة':'أضف إعلانًا أو كلمات مختارة','');
+  if(!result.flags.length)$('flags').append(el('li','لم تظهر تنبيهات إضافية ضمن القواعد المحدودة. راجع الدقة والمضمون بنفسك.'));
+  result.flags.forEach(f=>$('flags').appendChild(el('li',f)));
+  $('limitations').textContent=result.limitations;
+  $('results').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('cv').addEventListener('input',count);
+$('analyze').addEventListener('click',()=>render(CVInsight.analyze({cv:$('cv').value,job:$('job').value,manual:$('manual').value})));
+$('clear').addEventListener('click',()=>{for(const id of ['cv','job','manual'])$(id).value='';$('results').hidden=true;$('error').hidden=true;for(const id of ['checks','sections','matches','gaps','flags'])empty($(id));count();$('cv').focus();});
+$('demo').addEventListener('click',()=>{
+  $('cv').value='مثال افتراضي — سارة عبدالله\nexample@example.invalid\nالملخص المهني\nخبرة تطبيقية في خدمة العملاء ومبيعات التجزئة.\nالخبرات العملية\nممثلة خدمة عملاء | متجر افتراضي | 2023–2025\n• التعامل مع استفسارات العملاء ومعالجة الشكاوى.\n• متابعة المخزون وإعداد التقارير باستخدام Excel.\nالتعليم\nبكالوريوس إدارة أعمال\nالمهارات\nخدمة العملاء، Excel، التواصل، إدارة المخزون';
+  $('job').value='وظيفة ممثل خدمة عملاء: خبرة في خدمة العملاء ومبيعات التجزئة وحل الشكاوى والتواصل. إجادة Excel وCRM وPower BI.';
+  $('manual').value='';count();
+});
+$('print').addEventListener('click',()=>window.print());
+})();
+
+</script>
+</body></html>
